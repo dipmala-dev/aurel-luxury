@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AUREL — Curated for Everyday</title>
+
+    <meta
+        name="description"
+        content="AUREL — a minimal and aesthetic shopping experience."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER $75
+        <span>•</span>
+        EASY RETURNS
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <button
+            id="menu"
+            class="hamburger"
+            aria-label="Open menu"
+        >
+            ☰
+        </button>
+
+        <a href="#home" class="logo">
+            AUREL
+        </a>
+
+        <nav id="nav" class="nav">
+
+            <a href="#home">Home</a>
+
+            <a href="#shop">Shop</a>
+
+            <a href="#collections">Collections</a>
+
+            <a href="#new">New Arrivals</a>
+
+            <a href="#sale">Sale</a>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <button id="searchBtn" class="icon-btn">
+                ⌕
+            </button>
+
+            <button id="wishlistBtn" class="icon-btn">
+                ♡
+                <span id="wishCount" class="count">0</span>
+            </button>
+
+            <button id="cartBtn" class="icon-btn">
+                🛒
+                <span id="cartCount" class="count">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main id="home">
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    THE NEW EDIT
+                </span>
+
+                <h1>
+                    Live beautifully,
+                    <br>
+                    <em>Shop Effortlessly.</em>
+                </h1>
+
+                <p>
+                    Thoughtfully selected pieces for the way
+                    you live, dress and create.
+                </p>
+
+                <a href="#shop" class="btn primary-btn">
+                    Shop the collection
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img src="https://i.pinimg.com/736x/3c/a8/16/3ca816e2cf44757e283fb349c55c6ec3.jpg"
+                alt="Hero Image">
+
+                <div class="hero-label">
+
+                    NEW SEASON
+                    <br>
+
+                    <strong>2026 / 27</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section
+            id="collections"
+            class="section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        EXPLORE
+                    </span>
+
+                    <h2>
+                        Shop by category
+                    </h2>
+
+                </div>
+
+                <a href="#shop">
+                    View all →
+                </a>
+
+            </div>
+
+
+            <div
+                id="categories"
+                class="category-grid"
+            ></div>
+
+        </section>
+
+
+        <!-- ================= NEW ARRIVALS ================= -->
+
+        <section
+            id="new"
+            class="section section-light"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        JUST IN
+                    </span>
+
+                    <h2>
+                        New arrivals
+                    </h2>
+
+                </div>
+
+                <a href="#shop">
+                    Shop new →
+                </a>
+
+            </div>
+
+
+            <div
+                id="newProducts"
+                class="product-grid"
+            ></div>
+
+        </section>
+
+
+        <!-- ================= EDITORIAL ================= -->
+
+        <section class="editorial">
+
+            <div class="editorial-image">
+
+                <img
+                    src="https://i.pinimg.com/1200x/2c/47/12/2c47128b15251d64e9e0d1d230186196.jpg"
+                    alt="AUREL editorial collection"
+                >
+
+            </div>
+
+
+            <div class="editorial-content">
+
+                <span class="eyebrow">
+                    THE AUREL EDIT
+                </span>
+
+                <h2>
+                    Less, but
+                    <br>
+                    <em>better.</em>
+                </h2>
+
+                <p>
+                    Pieces chosen for their shape, texture
+                    and quiet ability to make everyday
+                    moments feel special.
+                </p>
+
+                <a
+                    href="#shop"
+                    class="btn outline-btn"
+                >
+                    Discover the edit
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SALE ================= -->
+
+        <section
+            id="sale"
+            class="section"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="eyebrow">
+                        A LITTLE EXTRA
+                    </span>
+
+                    <h2>
+                        Selected on sale
+                    </h2>
+
+                </div>
+
+                <a href="#shop">
+                    Shop sale →
+                </a>
+
+            </div>
+
+
+            <div
+                id="saleProducts"
+                class="product-grid"
+            ></div>
+
+        </section>
+
+
+        <!-- ================= NEWSLETTER ================= -->
+
+        <section class="newsletter">
+
+            <span class="eyebrow">
+                STAY IN THE LOOP
+            </span>
+
+            <h2>
+                Beautiful things,
+                <br>
+                <em>in your inbox.</em>
+            </h2>
+
+
+            <form id="newsletterForm">
+
+                <input
+                    id="emailInput"
+                    type="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <button
+                    type="submit"
+                    class="btn primary-btn"
+                >
+                    Subscribe →
+                </button>
+
+            </form>
+
+
+            <p id="newsletterMessage"></p>
+
+        </section>
+
+
+        <!-- ================= BENEFITS ================= -->
+
+        <section class="benefits">
+
+            <div class="benefit">
+
+                <span>01</span>
+
+                <h3>
+                    Free shipping
+                </h3>
+
+                <p>
+                    On orders over $75.
+                </p>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <span>02</span>
+
+                <h3>
+                    Easy returns
+                </h3>
+
+                <p>
+                    30 days to change your mind.
+                </p>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <span>03</span>
+
+                <h3>
+                    Secure checkout
+                </h3>
+
+                <p>
+                    Your details stay protected.
+                </p>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <span>04</span>
+
+                <h3>
+                    Thoughtfully packed
+                </h3>
+
+                <p>
+                    Every order, beautifully prepared.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= SHOP ================= -->
+
+    <section
+        id="shop"
+        class="shop-section"
+    >
+
+        <div class="shop-heading">
+
+            <div>
+
+                <span class="eyebrow">
+                    THE STORE
+                </span>
+
+                <h2>
+                    All pieces
+                </h2>
+
+            </div>
+
+
+            <div class="shop-controls">
+
+                <input
+                    id="searchInput"
+                    type="search"
+                    placeholder="Search products..."
+                >
+
+                <select id="sortSelect">
+
+                    <option value="featured">
+                        Featured
+                    </option>
+
+                    <option value="newest">
+                        Newest
+                    </option>
+
+                    <option value="price-low">
+                        Price: Low to High
+                    </option>
+
+                    <option value="price-high">
+                        Price: High to Low
+                    </option>
+
+                    <option value="rating">
+                        Highest Rated
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- Filters -->
+
+        <div
+            id="filters"
+            class="filters"
+        ></div>
+
+
+        <!-- Products -->
+
+        <div
+            id="shopProducts"
+            class="product-grid"
+        ></div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <a href="#home" class="logo">
+                AUREL
+            </a>
+
+            <p>
+                Curated for everyday.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                SHOP
+            </h4>
+
+            <a href="#shop">
+                All products
+            </a>
+
+            <a href="#new">
+                New arrivals
+            </a>
+
+            <a href="#sale">
+                Sale
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                HELP
+            </h4>
+
+            <a href="#">
+                Shipping
+            </a>
+
+            <a href="#">
+                Returns
+            </a>
+
+            <a href="#">
+                FAQ
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                ABOUT
+            </h4>
+
+            <a href="#">
+                Our story
+            </a>
+
+            <a href="#">
+                Journal
+            </a>
+
+            <a href="#">
+                Contact
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div
+        id="overlay"
+        class="overlay"
+    ></div>
+
+
+    <!-- ================= CART DRAWER ================= -->
+
+    <aside
+        id="cartDrawer"
+        class="drawer"
+    >
+
+        <div class="drawer-header">
+
+            <h2>
+                Your bag
+            </h2>
+
+            <button
+                id="closeCart"
+                class="close-btn"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            id="cartItems"
+            class="drawer-body"
+        ></div>
+
+
+        <div class="cart-footer">
+
+            <div class="total-row">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    $0.00
+                </strong>
+
+            </div>
+
+
+            <button
+                id="checkoutBtn"
+                class="btn primary-btn full-width"
+            >
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= WISHLIST DRAWER ================= -->
+
+    <aside
+        id="wishlistDrawer"
+        class="drawer"
+    >
+
+        <div class="drawer-header">
+
+            <h2>
+                Wishlist
+            </h2>
+
+            <button
+                id="closeWishlist"
+                class="close-btn"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            id="wishlistItems"
+            class="drawer-body"
+        ></div>
+
+    </aside>
+
+
+    <!-- ================= PRODUCT MODAL ================= -->
+
+    <div
+        id="productModal"
+        class="product-modal"
+    >
+
+        <button
+            id="closeModal"
+            class="modal-close"
+        >
+            ×
+        </button>
+
+
+        <div
+            id="productModalContent"
+        ></div>
+
+    </div>
+
+
+    <!-- Toast -->
+
+    <div
+        id="toast"
+        class="toast"
+    ></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
